@@ -186,6 +186,7 @@ Just for practice!
 | [0066-plus-one](https://github.com/MdSufiyanAzmat/DSA/tree/main/0066-plus-one/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MdSufiyanAzmat/DSA/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0202-happy-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0202-happy-number/) | Easy |
+| [0263-ugly-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0268-missing-number/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/MdSufiyanAzmat/DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
