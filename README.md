@@ -36,6 +36,7 @@ Just for practice!
 | [2833-furthest-point-from-origin](https://github.com/MdSufiyanAzmat/DSA/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/MdSufiyanAzmat/DSA/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MdSufiyanAzmat/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -160,6 +161,7 @@ Just for practice!
 | [0289-game-of-life](https://github.com/MdSufiyanAzmat/DSA/tree/main/0289-game-of-life/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/MdSufiyanAzmat/DSA/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0950-reveal-cards-in-increasing-order](https://github.com/MdSufiyanAzmat/DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MdSufiyanAzmat/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -211,6 +213,7 @@ Just for practice!
 | [0456-132-pattern](https://github.com/MdSufiyanAzmat/DSA/tree/main/0456-132-pattern/) | Medium |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/MdSufiyanAzmat/DSA/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/MdSufiyanAzmat/DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MdSufiyanAzmat/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
