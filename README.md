@@ -85,6 +85,7 @@ Just for practice!
 | [1499-max-value-of-equation](https://github.com/MdSufiyanAzmat/DSA/tree/main/1499-max-value-of-equation/) | Hard |
 | [1696-jump-game-vi](https://github.com/MdSufiyanAzmat/DSA/tree/main/1696-jump-game-vi/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/MdSufiyanAzmat/DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2256-minimum-average-difference](https://github.com/MdSufiyanAzmat/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/MdSufiyanAzmat/DSA/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/MdSufiyanAzmat/DSA/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
@@ -141,6 +142,7 @@ Just for practice!
 | [0209-minimum-size-subarray-sum](https://github.com/MdSufiyanAzmat/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/MdSufiyanAzmat/DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/MdSufiyanAzmat/DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [2256-minimum-average-difference](https://github.com/MdSufiyanAzmat/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
