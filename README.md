@@ -32,6 +32,7 @@ Just for practice!
 | [0796-rotate-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/0796-rotate-string/) | Easy |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/1525-number-of-good-ways-to-split-a-string/) | Medium |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/MdSufiyanAzmat/DSA/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/MdSufiyanAzmat/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/MdSufiyanAzmat/DSA/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MdSufiyanAzmat/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/MdSufiyanAzmat/DSA/tree/main/2833-furthest-point-from-origin/) | Easy |
