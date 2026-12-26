@@ -1,18 +1,17 @@
 class Solution {
 public:
-    vector<int> memo;  // -1 = unknown, 0 = false, 1 = true
-
+    vector<int> memo;  
     bool helper(vector<int>& nums, int i) {
-        if (i >= nums.size() - 1) return true;      // reached or passed end
-        if (memo[i] != -1) return memo[i];          // cache hit
+        if (i >= nums.size() - 1) return true;      
+        if (memo[i] != -1) return memo[i];          
 
         int val = nums[i];
         for (int j = 1; j <= val; j++) {
             if (helper(nums, i + j)) {
-                return memo[i] = 1;                 // cache true
+                return memo[i] = 1;                 
             }
         }
-        return memo[i] = 0;                         // cache false
+        return memo[i] = 0;                         
     }
 
     bool canJump(vector<int>& nums) {
