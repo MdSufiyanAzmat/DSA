@@ -81,6 +81,7 @@ Just for practice!
 | [0189-rotate-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0200-number-of-islands](https://github.com/MdSufiyanAzmat/DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/MdSufiyanAzmat/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/MdSufiyanAzmat/DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/MdSufiyanAzmat/DSA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0268-missing-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0268-missing-number/) | Easy |
 | [0274-h-index](https://github.com/MdSufiyanAzmat/DSA/tree/main/0274-h-index/) | Medium |
@@ -161,6 +162,7 @@ Just for practice!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/MdSufiyanAzmat/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/MdSufiyanAzmat/DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/MdSufiyanAzmat/DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/MdSufiyanAzmat/DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [2256-minimum-average-difference](https://github.com/MdSufiyanAzmat/DSA/tree/main/2256-minimum-average-difference/) | Medium |
