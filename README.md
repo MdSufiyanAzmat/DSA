@@ -12,6 +12,7 @@ Just for practice!
 | [0160-intersection-of-two-linked-lists](https://github.com/MdSufiyanAzmat/DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0268-missing-number/) | Easy |
+| [0380-insert-delete-getrandom-o1](https://github.com/MdSufiyanAzmat/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/1525-number-of-good-ways-to-split-a-string/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -84,6 +85,7 @@ Just for practice!
 | [0268-missing-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0268-missing-number/) | Easy |
 | [0274-h-index](https://github.com/MdSufiyanAzmat/DSA/tree/main/0274-h-index/) | Medium |
 | [0289-game-of-life](https://github.com/MdSufiyanAzmat/DSA/tree/main/0289-game-of-life/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/MdSufiyanAzmat/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0456-132-pattern](https://github.com/MdSufiyanAzmat/DSA/tree/main/0456-132-pattern/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/MdSufiyanAzmat/DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -216,6 +218,7 @@ Just for practice!
 | [0202-happy-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0202-happy-number/) | Easy |
 | [0263-ugly-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0268-missing-number/) | Easy |
+| [0380-insert-delete-getrandom-o1](https://github.com/MdSufiyanAzmat/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/MdSufiyanAzmat/DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 | [1201-ugly-number-iii](https://github.com/MdSufiyanAzmat/DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
@@ -244,6 +247,7 @@ Just for practice!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/MdSufiyanAzmat/DSA/tree/main/0155-min-stack/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/MdSufiyanAzmat/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/MdSufiyanAzmat/DSA/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -334,6 +338,7 @@ Just for practice!
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/MdSufiyanAzmat/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/MdSufiyanAzmat/DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
