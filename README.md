@@ -99,6 +99,7 @@ Just for practice!
 | [1288-remove-covered-intervals](https://github.com/MdSufiyanAzmat/DSA/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1499-max-value-of-equation](https://github.com/MdSufiyanAzmat/DSA/tree/main/1499-max-value-of-equation/) | Hard |
 | [1696-jump-game-vi](https://github.com/MdSufiyanAzmat/DSA/tree/main/1696-jump-game-vi/) | Medium |
+| [1929-concatenation-of-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/MdSufiyanAzmat/DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2256-minimum-average-difference](https://github.com/MdSufiyanAzmat/DSA/tree/main/2256-minimum-average-difference/) | Medium |
@@ -187,6 +188,7 @@ Just for practice!
 | [0289-game-of-life](https://github.com/MdSufiyanAzmat/DSA/tree/main/0289-game-of-life/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/MdSufiyanAzmat/DSA/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0950-reveal-cards-in-increasing-order](https://github.com/MdSufiyanAzmat/DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
+| [1929-concatenation-of-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MdSufiyanAzmat/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/MdSufiyanAzmat/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
