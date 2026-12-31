@@ -89,6 +89,7 @@ Just for practice!
 | [0289-game-of-life](https://github.com/MdSufiyanAzmat/DSA/tree/main/0289-game-of-life/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/MdSufiyanAzmat/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0456-132-pattern](https://github.com/MdSufiyanAzmat/DSA/tree/main/0456-132-pattern/) | Medium |
+| [0485-max-consecutive-ones](https://github.com/MdSufiyanAzmat/DSA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/MdSufiyanAzmat/DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/MdSufiyanAzmat/DSA/tree/main/0875-koko-eating-bananas/) | Medium |
