@@ -28,6 +28,7 @@ Just for practice!
 | [0006-zigzag-conversion](https://github.com/MdSufiyanAzmat/DSA/tree/main/0006-zigzag-conversion/) | Medium |
 | [0020-valid-parentheses](https://github.com/MdSufiyanAzmat/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0068-text-justification](https://github.com/MdSufiyanAzmat/DSA/tree/main/0068-text-justification/) | Hard |
 | [0072-edit-distance](https://github.com/MdSufiyanAzmat/DSA/tree/main/0072-edit-distance/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0257-binary-tree-paths](https://github.com/MdSufiyanAzmat/DSA/tree/main/0257-binary-tree-paths/) | Easy |
@@ -77,6 +78,7 @@ Just for practice!
 | [0054-spiral-matrix](https://github.com/MdSufiyanAzmat/DSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0055-jump-game](https://github.com/MdSufiyanAzmat/DSA/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/MdSufiyanAzmat/DSA/tree/main/0066-plus-one/) | Easy |
+| [0068-text-justification](https://github.com/MdSufiyanAzmat/DSA/tree/main/0068-text-justification/) | Hard |
 | [0073-set-matrix-zeroes](https://github.com/MdSufiyanAzmat/DSA/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/MdSufiyanAzmat/DSA/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0134-gas-station](https://github.com/MdSufiyanAzmat/DSA/tree/main/0134-gas-station/) | Medium |
@@ -193,6 +195,7 @@ Just for practice!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/MdSufiyanAzmat/DSA/tree/main/0054-spiral-matrix/) | Medium |
+| [0068-text-justification](https://github.com/MdSufiyanAzmat/DSA/tree/main/0068-text-justification/) | Hard |
 | [0289-game-of-life](https://github.com/MdSufiyanAzmat/DSA/tree/main/0289-game-of-life/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/MdSufiyanAzmat/DSA/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0950-reveal-cards-in-increasing-order](https://github.com/MdSufiyanAzmat/DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
