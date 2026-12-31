@@ -27,6 +27,7 @@ Just for practice!
 | [0003-longest-substring-without-repeating-characters](https://github.com/MdSufiyanAzmat/DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0020-valid-parentheses](https://github.com/MdSufiyanAzmat/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0072-edit-distance](https://github.com/MdSufiyanAzmat/DSA/tree/main/0072-edit-distance/) | Medium |
+| [0151-reverse-words-in-a-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0257-binary-tree-paths](https://github.com/MdSufiyanAzmat/DSA/tree/main/0257-binary-tree-paths/) | Easy |
 | [0316-remove-duplicate-letters](https://github.com/MdSufiyanAzmat/DSA/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0394-decode-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/0394-decode-string/) | Medium |
@@ -121,6 +122,7 @@ Just for practice!
 | [0061-rotate-list](https://github.com/MdSufiyanAzmat/DSA/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/MdSufiyanAzmat/DSA/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0086-partition-list](https://github.com/MdSufiyanAzmat/DSA/tree/main/0086-partition-list/) | Medium |
+| [0151-reverse-words-in-a-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/MdSufiyanAzmat/DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0189-rotate-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0202-happy-number/) | Easy |
