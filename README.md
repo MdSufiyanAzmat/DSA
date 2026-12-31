@@ -97,6 +97,7 @@ Just for practice!
 | [1004-max-consecutive-ones-iii](https://github.com/MdSufiyanAzmat/DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1014-best-sightseeing-pair](https://github.com/MdSufiyanAzmat/DSA/tree/main/1014-best-sightseeing-pair/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/MdSufiyanAzmat/DSA/tree/main/1288-remove-covered-intervals/) | Medium |
+| [1470-shuffle-the-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/1470-shuffle-the-array/) | Easy |
 | [1499-max-value-of-equation](https://github.com/MdSufiyanAzmat/DSA/tree/main/1499-max-value-of-equation/) | Hard |
 | [1696-jump-game-vi](https://github.com/MdSufiyanAzmat/DSA/tree/main/1696-jump-game-vi/) | Medium |
 | [1929-concatenation-of-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/1929-concatenation-of-array/) | Easy |
