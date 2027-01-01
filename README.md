@@ -164,6 +164,7 @@ Just for practice!
 | [0209-minimum-size-subarray-sum](https://github.com/MdSufiyanAzmat/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/MdSufiyanAzmat/DSA/tree/main/0222-count-complete-tree-nodes/) | Easy |
 | [0268-missing-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/MdSufiyanAzmat/DSA/tree/main/0278-first-bad-version/) | Easy |
 | [0456-132-pattern](https://github.com/MdSufiyanAzmat/DSA/tree/main/0456-132-pattern/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/MdSufiyanAzmat/DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/MdSufiyanAzmat/DSA/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -449,4 +450,8 @@ Just for practice!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/MdSufiyanAzmat/DSA/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
