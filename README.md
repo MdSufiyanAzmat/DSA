@@ -18,6 +18,7 @@ Just for practice!
 | [2053-kth-distinct-string-in-an-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/MdSufiyanAzmat/DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2367-number-of-arithmetic-triplets](https://github.com/MdSufiyanAzmat/DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3731-find-missing-elements](https://github.com/MdSufiyanAzmat/DSA/tree/main/3731-find-missing-elements/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/MdSufiyanAzmat/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -113,6 +114,7 @@ Just for practice!
 | [2196-create-binary-tree-from-descriptions](https://github.com/MdSufiyanAzmat/DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2256-minimum-average-difference](https://github.com/MdSufiyanAzmat/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2367-number-of-arithmetic-triplets](https://github.com/MdSufiyanAzmat/DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/MdSufiyanAzmat/DSA/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/MdSufiyanAzmat/DSA/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
@@ -134,6 +136,7 @@ Just for practice!
 | [0189-rotate-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/MdSufiyanAzmat/DSA/tree/main/0202-happy-number/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/MdSufiyanAzmat/DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [2367-number-of-arithmetic-triplets](https://github.com/MdSufiyanAzmat/DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -317,6 +320,7 @@ Just for practice!
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2367-number-of-arithmetic-triplets](https://github.com/MdSufiyanAzmat/DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 ## Tree
