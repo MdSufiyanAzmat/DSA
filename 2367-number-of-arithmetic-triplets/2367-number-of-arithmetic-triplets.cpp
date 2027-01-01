@@ -4,13 +4,10 @@ public:
        int n = nums.size() ;
        int ans = 0;
        for(int i=0; i<n; i++){
-        for(int j=i+1; j<n; j++){
-            for(int k =j+1; k<n; k++){
-                if(nums[k]-nums[j] == diff && nums[j] - nums[i] == diff){
-                    ans++;
-                }
+        if((find(nums.begin(), nums.end(), nums[i] + diff) != nums.end()) &&
+            (find(nums.begin(), nums.end(), nums[i] + (2 * diff)) != nums.end())){
+                ans++;
             }
-        }
        }
        return ans;
     }
