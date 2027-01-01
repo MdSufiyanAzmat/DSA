@@ -70,6 +70,7 @@ Just for practice!
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/MdSufiyanAzmat/DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/MdSufiyanAzmat/DSA/tree/main/0015-3sum/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/MdSufiyanAzmat/DSA/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/MdSufiyanAzmat/DSA/tree/main/0035-search-insert-position/) | Easy |
@@ -121,6 +122,7 @@ Just for practice!
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/MdSufiyanAzmat/DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/MdSufiyanAzmat/DSA/tree/main/0015-3sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MdSufiyanAzmat/DSA/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MdSufiyanAzmat/DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
@@ -269,6 +271,7 @@ Just for practice!
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/MdSufiyanAzmat/DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0045-jump-game-ii](https://github.com/MdSufiyanAzmat/DSA/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/MdSufiyanAzmat/DSA/tree/main/0055-jump-game/) | Medium |
 | [0134-gas-station](https://github.com/MdSufiyanAzmat/DSA/tree/main/0134-gas-station/) | Medium |
