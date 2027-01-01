@@ -117,6 +117,7 @@ Just for practice!
 | [2367-number-of-arithmetic-triplets](https://github.com/MdSufiyanAzmat/DSA/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/MdSufiyanAzmat/DSA/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/2908-minimum-sum-of-mountain-triplets-i/) | Easy |
+| [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/MdSufiyanAzmat/DSA/tree/main/2909-minimum-sum-of-mountain-triplets-ii/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/MdSufiyanAzmat/DSA/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/MdSufiyanAzmat/DSA/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3731-find-missing-elements](https://github.com/MdSufiyanAzmat/DSA/tree/main/3731-find-missing-elements/) | Easy |
@@ -185,6 +186,7 @@ Just for practice!
 | [0528-random-pick-with-weight](https://github.com/MdSufiyanAzmat/DSA/tree/main/0528-random-pick-with-weight/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/MdSufiyanAzmat/DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [2256-minimum-average-difference](https://github.com/MdSufiyanAzmat/DSA/tree/main/2256-minimum-average-difference/) | Medium |
+| [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/MdSufiyanAzmat/DSA/tree/main/2909-minimum-sum-of-mountain-triplets-ii/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
